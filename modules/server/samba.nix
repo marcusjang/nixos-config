@@ -27,12 +27,15 @@ in
 		enable = true;
 		nssmdns4 = true;
 		nssmdns6 = true;
-		publish = {
-			enable = true;
-			addresses = true;
-			domain = true;
-			userServices = true;
-			workstation = true;
+		settings = {
+			publish = {
+				publish-addresses = true;
+				publish-domain = true;
+				publish-hinfo = true;
+				publish-workstation = true;
+				disable-publishing = false;
+				disable-user-service-publishing = false;
+			};
 		};
 		openFirewall = true;
 	};

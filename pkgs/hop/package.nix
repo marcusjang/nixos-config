@@ -31,7 +31,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
 	pnpmDeps = fetchPnpmDeps {
 		inherit (finalAttrs) pname version src;
 		fetcherVersion = 4;
-		hash = "sha256-QVFRNTROtvHFJc/vN+wOCXrfd9bh/jZmKk5VoOexfn4=";
+		hash = "sha256-10ky95RjkJXaPrY8G2M15f7EQ2y/zKd9uPRNHY0maq4=";
 	};
 
 	cargoRoot = "apps/desktop/src-tauri";

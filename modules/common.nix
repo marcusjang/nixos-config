@@ -42,7 +42,6 @@
 		"boot.shell_on_fail"
 	];
 	boot.consoleLogLevel = 0;
-	boot.initrd.verbose = false;
 
 	security.polkit.enable = true;
     security.polkit.extraConfig = ''

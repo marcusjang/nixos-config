@@ -3,7 +3,7 @@
 	environment.systemPackages = with pkgs; [
 		hop
 		scriptorium
-		libreoffice-fresh
+		libreoffice
 		hunspell
 		hunspellDicts.en_US
 		hunspellDicts.en_GB-ise

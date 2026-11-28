@@ -45,10 +45,10 @@
 			dash-to-dock
 			lockscreen-extension
 			no-overview
-			quick-settings-tweaker
+			#quick-settings-tweaker
 			rounded-corners
-			rounded-window-corners
-			gnome-brightness-control
+			#rounded-window-corners
+			#gnome-brightness-control
 			sleep-through-notifications
 		]);
 	};

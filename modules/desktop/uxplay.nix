@@ -9,11 +9,15 @@
 		enable = true;
 		nssmdns4 = true;
 		nssmdns6 = true;
-		publish = {
-			enable = true;
-			domain = true;
-			userServices = true;
+		settings = {
+			publish = {
+				publish-addresses = true;
+				publish-domain = true;
+				disable-publishing = false;
+				disable-user-service-publishing = false;
+			};
 		};
+		openFirewall = true;
 	};
 
 	networking.firewall.allowedTCPPorts = [ 28016 28017 28018 ];

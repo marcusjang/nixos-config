@@ -1,0 +1,13 @@
+{
+	gnomeExtensions
+}:
+gnomeExtensions.buildShellExtension {
+	uuid = "lockscreen-extension@pratap.fastmail.fm";
+	name = "lockscreen-extension";
+	pname = "lockscreen-extension";
+	description = "Customize GNOME's Lockscreen from the lockscreen itself.";
+	link = "https://extensions.gnome.org/extension/7472/lockscreen-extension/";
+	version = 18;
+	sha256 = "sha256-l8YU1cfispKbU1GN9Rb3KofrfSyUs/nYHQvvDdeclCA=";
+	metadata = "ewogICJfZ2VuZXJhdGVkIjogIkdlbmVyYXRlZCBieSBTd2VldFRvb3RoLCBkbyBub3QgZWRpdCIsCiAgImRlc2NyaXB0aW9uIjogIkN1c3RvbWl6ZSBHTk9NRSdzIExvY2tzY3JlZW4gZnJvbSB0aGUgbG9ja3NjcmVlbiBpdHNlbGYuIiwKICAiZG9uYXRpb25zIjogewogICAgImJ1eW1lYWNvZmZlZSI6ICJwcmF0YXAucGFuYWJha2EiCiAgfSwKICAibmFtZSI6ICJMb2Nrc2NyZWVuIEV4dGVuc2lvbiIsCiAgInNlc3Npb24tbW9kZXMiOiBbCiAgICAidW5sb2NrLWRpYWxvZyIKICBdLAogICJzZXR0aW5ncy1zY2hlbWEiOiAib3JnLmdub21lLnNoZWxsLmV4dGVuc2lvbnMubG9ja3NjcmVlbi1leHRlbnNpb24iLAogICJzaGVsbC12ZXJzaW9uIjogWwogICAgIjQ2IiwKICAgICI0NyIsCiAgICAiNDgiLAogICAgIjQ5IiwKICAgICI1MCIsCiAgICAiNTEiCiAgXSwKICAidXJsIjogImh0dHBzOi8vZ2l0aHViLmNvbS9wcmF0YXAtcGFuYWJha2EvZ3NlLWxvY2tzY3JlZW4tZXh0ZW5zaW9uIiwKICAidXVpZCI6ICJsb2Nrc2NyZWVuLWV4dGVuc2lvbkBwcmF0YXAuZmFzdG1haWwuZm0iLAogICJ2ZXJzaW9uIjogMTgKfQ==";
+}

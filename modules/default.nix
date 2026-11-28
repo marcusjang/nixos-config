@@ -20,7 +20,7 @@
 			niri = import ./desktop/de/niri.nix;
 		};
 		ime = {
-			ibus-hangul = import ./desktop/ime/ibus.nix;
+			ibus = import ./desktop/ime/ibus.nix;
 			kime = import ./desktop/ime/kime.nix;
 		};
 	};

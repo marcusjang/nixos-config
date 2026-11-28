@@ -47,8 +47,7 @@
 			no-overview
 			#quick-settings-tweaker
 			rounded-corners
-			#rounded-window-corners
-			#gnome-brightness-control
+			rounded-window-corners-native
 			sleep-through-notifications
 		]);
 	};

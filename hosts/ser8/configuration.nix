@@ -76,6 +76,26 @@
 		};
 	};
 
+	security.pam.services.login-nou2f = {
+		u2fAuth = false;
+		enableGnomeKeyring = true;
+	};
+
+	security.pam.services.gdm-password.text = lib.mkForce (
+			let
+			hasSession = pkgs.writeShellScript "has-session" ''
+			[ "$(${pkgs.systemd}/bin/loginctl show-user "$PAM_USER" -p State --value 2>/dev/null)" = active ]
+			'';
+			in ''
+			auth  [success=ok default=1]  pam_exec.so quiet ${hasSession}
+			auth  sufficient              ${pkgs.pam_u2f}/lib/security/pam_u2f.so userverification=1 cue
+			auth  substack                login-nou2f
+			account   include   login
+			password  substack  login
+			session   include   login
+			''
+			);
+
 	networking.hostName = "ser8";
 	networking.networkmanager.enable = true;
 	time.timeZone = "Asia/Seoul";

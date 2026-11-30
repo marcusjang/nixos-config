@@ -25,6 +25,7 @@
 		xdg-desktop-portal-gtk
 		xprop
 		yacreader
+		qimgv
 	];
 
 	# Mikrotik Winbox MAC neighbor discovery port

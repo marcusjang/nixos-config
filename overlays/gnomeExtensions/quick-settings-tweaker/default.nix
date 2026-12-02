@@ -7,13 +7,13 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
 	pname = "gnome-shell-extension-quick-settings-tweaks";
-	version = "2.2-offx1.1";
+	version = "2.2-offx1.1-261202";
 
 	src = fetchFromGitHub {
 		owner = "jstockdale";
 		repo = "quick-settings-tweaks";
-		rev = "v${finalAttrs.version}";
-		hash = "sha256-HEMkTgQ5ITkGzo++Hr2y6uBUPvWhKbAtcaPKrYu0a1U=";
+		rev = "aa18c94df834292fa110bbfba484b9ee502e26fa";
+		hash = "sha256-OdeQcz2EzEwohkcz9KWbe4xW9ES19LsT8IAWcNMKvSI=";
 	};
 
 	passthru = {
@@ -31,7 +31,7 @@ stdenv.mkDerivation (finalAttrs: {
 		runHook preBuild
 		mkdir -p target/out
 
-		tsc --noCheck
+		tsc --noCheck --rootDir ./src
 		cp -r target/tsc/* target/out
 
 		sass --no-source-map src/stylesheet.scss:target/out/stylesheet.css

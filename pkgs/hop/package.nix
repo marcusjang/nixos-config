@@ -18,24 +18,24 @@
 }:
 rustPlatform.buildRustPackage (finalAttrs: {
 	pname = "hop";
-	version = "0.5.4";
+	version = "0.5.6";
 
 	src = fetchFromGitHub {
 		owner = "golbin";
 		repo = "hop";
 		tag = "v${finalAttrs.version}";
-		hash = "sha256-RRUg0PB7BqNzYsrjNs95gr/AET4QPo+vTL8G2FLJAeU=";
+		hash = "sha256-YLHZUdUURcT5GNB3IP56gBVer0s36SY20YJtvrO2Kfo=";
 		fetchSubmodules = true;
 	};
 
 	pnpmDeps = fetchPnpmDeps {
 		inherit (finalAttrs) pname version src;
 		fetcherVersion = 4;
-		hash = "sha256-10ky95RjkJXaPrY8G2M15f7EQ2y/zKd9uPRNHY0maq4=";
+		hash = "sha256-V595auM/QOZ/9cGLatB9htlFX/9OcDc2+OXwlXeVa1Q=";
 	};
 
 	cargoRoot = "apps/desktop/src-tauri";
-	cargoHash = "sha256-t3c6Gd86vYC2Bd1OT5dNG1F7yWjFEm0tNpreUc7btqk=";
+	cargoHash = "sha256-weC0bf5GvSSohUmSD0Kmsp+xwtIyzzh5zJmit0DuQxw=";
 	buildAndTestSubdir = finalAttrs.cargoRoot;
 
 	passthru = {

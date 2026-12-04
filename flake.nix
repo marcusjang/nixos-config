@@ -4,13 +4,31 @@
 	inputs = {
 		nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
 		nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
-		hardware.url = "github:nixos/nixos-hardware";
-		wsl.url = "github:nix-community/NixOS-WSL/main";
-		harmonia.url = "github:nix-community/harmonia?ref=harmonia-v3.3.0";
 		flake-utils.url = "github:numtide/flake-utils";
 		flake-compat.url = "github:edolstra/flake-compat";
-		copyparty.url = "github:9001/copyparty";
-		ghostty.url = "github:ghostty-org/ghostty?ref=v1.4.0";
+		hardware = {
+			url = "github:nixos/nixos-hardware";
+			inputs.nixpkgs.follows = "nixpkgs";
+		};
+		wsl = {
+			url = "github:nix-community/NixOS-WSL/main";
+			inputs.nixpkgs.follows = "nixpkgs";
+			inputs.flake-compat.follows = "flake-compat";
+		};
+		harmonia = {
+			url = "github:nix-community/harmonia?ref=harmonia-v3.3.0";
+			inputs.nixpkgs.follows = "nixpkgs";
+		};
+		copyparty = {
+			url = "github:9001/copyparty";
+			inputs.nixpkgs.follows = "nixpkgs";
+			inputs.flake-utils.follows = "flake-utils";
+		};
+		ghostty = {
+			url = "github:ghostty-org/ghostty?ref=v1.4.0";
+			inputs.nixpkgs.follows = "nixpkgs";
+			inputs.flake-compat.follows = "flake-compat";
+		};
 		disko = {
 			url = "github:nix-community/disko/latest";
 			inputs.nixpkgs.follows = "nixpkgs";

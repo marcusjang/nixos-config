@@ -17,7 +17,6 @@
 		uxplay = import ./desktop/uxplay.nix;
 		de = {
 			gnome = import ./desktop/de/gnome.nix;
-			niri = import ./desktop/de/niri.nix;
 		};
 		ime = {
 			ibus = import ./desktop/ime/ibus.nix;
